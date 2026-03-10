@@ -23,7 +23,7 @@ public class CalculatorController {
             resultLabel.setText("Sum: " + sum + ", Substract: "+ substraction +", Product: " + product + " , Devision: "+devision);
 
             // Save to DB
-            ResultService.saveResult(num1, num2, sum, product);
+            ResultService.saveResult(num1, num2, sum, substraction, product, devision);
 
         } catch (NumberFormatException e) {
             resultLabel.setText("Please enter valid numbers!");
